@@ -1,0 +1,418 @@
+.section-index-navbar {
+  width: 1440px;
+  background-color: #014e56;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 73px;
+}
+
+.section-container {
+  width: 1110px;
+}
+
+.navbar {
+  height: 48px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar button {
+  cursor: pointer;
+  background-color: #014e56ff;
+  color: #ffffff;
+  padding: 10px 32px;
+  border-radius: 24px;
+  border: 2px solid #ffffff;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 28px;
+  transition: 0.3s;
+}
+
+.navbar button:hover {
+  transform: scale(0.95);
+  background-color: rgba(255, 255, 255, 1);
+  color: rgba(0, 37, 41, 1);
+}
+
+.navbar button:active {
+  transform: scale(0.95);
+  border-color: rgb(137, 136, 136);
+  color: rgb(161, 160, 160);
+  background-color: #014e56ff;
+}
+
+.navbar-logo-link {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.header-logo-link svg path {
+  transition: 0.3s ease;
+}
+
+.header-logo-link:active svg path {
+  fill: #f67e7e;
+}
+
+.section-about {
+  padding-top: 129px;
+  padding-bottom: 250px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #014e56ff;
+}
+
+.shapes-img {
+  position: absolute;
+  left: -121px;
+  width: 80px;
+}
+
+.header-shaped {
+  position: absolute;
+  bottom: -250px;
+  left: 750px;
+  width: 350px;
+}
+
+.section-team-squat {
+  padding: 140px 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #002529;
+}
+
+.contact-squat {
+  display: flex;
+  gap: 125px;
+}
+
+.text-squat-building {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  color: aliceblue;
+  width: 445px;
+}
+
+.about-content {
+  text-align: center;
+  font-size: 700;
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  color: #fff;
+  padding-bottom: 64px;
+}
+
+.about-buldin {
+  display: flex;
+  width: 540px;
+}
+
+.about-imga {
+  position: relative;
+}
+
+.about-img {
+  position: absolute;
+  bottom: -140px;
+  left: 1130px;
+}
+
+.section-role-models {
+  padding: 140px 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #004047ff;
+}
+
+.great-text {
+  text-align: center;
+}
+
+.sectiond-ready {
+  padding: 76px 260px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: rgba(246, 126, 126, 1);
+}
+
+.section-footer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #004047ff;
+}
+
+.footer-wrapper {
+  display: flex;
+  align-items: center;
+  /* justify-content: space-between; */
+  padding: 48px 0 48px 0;
+}
+
+.footer-menyu {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+}
+
+.footer-logo  svg path {
+  color: #ffffff;
+ 
+
+}
+
+.footer-logo-link:hover svg path {
+  fill: #f67e7e;
+    transition: 0.3s;
+}
+
+.footer-nav-list {
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  margin-right: 125px;
+}
+
+.footer-ul-li a {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 0;
+  transition: 0.3s;
+}
+
+.footer-ul-li a:hover {
+  color: #f67e7e;
+}
+
+.footer-paragraf {
+  color: #ffffff;
+  opacity: 60%;
+  margin-right: 407px;
+}
+
+.footer-links-wrapper {
+  display: flex;
+  align-items: end;
+  flex-direction: column;
+}
+
+.footer-social-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 51px;
+}
+
+.footer-social-links .child-1:hover svg path {
+  fill: #f67e7e;
+  transition: 0.3s;
+}
+
+.footer-social-links .child-2:hover svg path {
+  fill: #f67e7e;
+  transition: 0.3s;
+}
+
+.footer-social-links .child-3:hover svg path {
+  fill: #f67e7e;
+  transition: 0.3s;
+}
+
+.footer-site-info-p {
+  color: #ffffff;
+  opacity: 60%;
+}
+
+.section-about-header {
+  padding: 120px 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #014e56ff;
+}
+
+.section-directors-department {
+  padding: 140px 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #004047;
+}
+
+.section-company {
+  padding: 140px 160px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #012f34;
+}
+
+.img-clients {
+  position: absolute;
+}
+
+.section-contak {
+  padding: 73px 165px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #014e56;
+}
+
+.section-contact-medium {
+  padding: 50px 165px 120px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #014e56;
+}
+
+.part-contact {
+  display: flex;
+}
+
+.contact {
+  width: 540px;
+}
+
+.medium-title {
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 100px;
+  color: #fff;
+}
+
+.input-info {
+  width: 540px;
+  background-color: #014e56;
+  border: none;
+  border-bottom: 2px solid #ffffff;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.input-info:focus {
+  outline: none;
+}
+
+.input-info:hover {
+  border-bottom: 2px solid #79c8c7;
+}
+
+.input-info:active {
+  border-bottom: 2px solid #f67e7e;
+}
+
+.fill-in-the-input {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input-text {
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: -0.12px;
+  color: #fff;
+  padding-top: 10px;
+}
+
+.input-text-messages {
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: -0.12px;
+  color: #fff;
+  padding-top: 20px;
+}
+
+.img-medium {
+  position: relative;
+}
+
+.background-medium {
+  position: absolute;
+  left: -150px;
+}
+
+.medium-img {
+  position: absolute;
+  right: -150px;
+  top: -105px;
+}
+
+.background-img-about {
+  position: absolute;
+  top: -140px;
+  right: 880px;
+}
+
+.profession {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #79c8c7;
+}
+
+.name {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0;
+  color: #fff;
+}
+
+.end-derector {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #79c8c7;
+}
+
+.site {
+  display: flex;
+}
+
+.site:hover svg path {
+  fill: #f67e7e;
+  transition: 0.3s;
+}
+
+.icon-x {
+  display: flex;
+  padding: 20px;
+  border-radius: 50px;
+  border: none;
+  background-color: #79c8c7;
+  position: relative;
+  bottom: -85px;
+  right: -130px;
+  transition: 0.3s;
+}
+
+.icon-x:hover {
+  transform: scale(0.95);
+  background-color: #f67e7e;
+}
+
+.director-about-img {
+  position: absolute;
+  top: -665px;
+  right: -230px;
+}
